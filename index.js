@@ -1,1 +1,2 @@
-console.log("Mi primer programa en Node.js")
+require("./src/index");
+
